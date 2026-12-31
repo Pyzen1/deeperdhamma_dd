@@ -1,0 +1,104 @@
+{
+  "format": "sharded_v1",
+  "version": 1798347959,
+  "corpus_sha256": "b14ae401bc3aedaa7c143064dfd1b9491f1d2492936bcf6226211b2e331db49a",
+  "core": {
+    "id": "core",
+    "file": "core.db.gz",
+    "raw_file": "core.db",
+    "raw_bytes": 21291008,
+    "gz_bytes": 4792480,
+    "sha256": "de91bfca6bdcff4de010aa589be9e8de929c9ef6dfc07b9a805d2332f1aedc0c"
+  },
+  "talks": [
+    {
+      "id": "talks_1",
+      "shard": 1,
+      "file": "talks_1.db.gz",
+      "raw_file": "talks_1.db",
+      "raw_bytes": 69386240,
+      "gz_bytes": 27003658,
+      "sha256": "e67e6a9c101d5f402ae26b497ec630b7c229959b34cc2892fa141be95793d14b",
+      "episodes": 732
+    },
+    {
+      "id": "talks_2",
+      "shard": 2,
+      "file": "talks_2.db.gz",
+      "raw_file": "talks_2.db",
+      "raw_bytes": 70918144,
+      "gz_bytes": 27655798,
+      "sha256": "ada84f078d01444101edcd0ff2a9e901fc7858919038e2b83b2b89cda66c72f7",
+      "episodes": 755
+    },
+    {
+      "id": "talks_3",
+      "shard": 3,
+      "file": "talks_3.db.gz",
+      "raw_file": "talks_3.db",
+      "raw_bytes": 72081408,
+      "gz_bytes": 28038886,
+      "sha256": "67927014022ef649efc45970662bebf75608c7156ac11f810d687b8f8bec8f43",
+      "episodes": 772
+    },
+    {
+      "id": "talks_4",
+      "shard": 4,
+      "file": "talks_4.db.gz",
+      "raw_file": "talks_4.db",
+      "raw_bytes": 73191424,
+      "gz_bytes": 28465190,
+      "sha256": "cbc3aa20dee7a4950b632aa754b02bb7fc00142d0ea63cc7d14aad850791a147",
+      "episodes": 759
+    }
+  ],
+  "words": [
+    {
+      "id": "words_1",
+      "shard": 1,
+      "file": "words_1.db.gz",
+      "raw_file": "words_1.db",
+      "raw_bytes": 42242048,
+      "gz_bytes": 26646597,
+      "sha256": "bc29f3bf9370ed4423088e967d48ca93e8d95c92676bc21e0bcac32f10c26827",
+      "episodes": 732
+    },
+    {
+      "id": "words_2",
+      "shard": 2,
+      "file": "words_2.db.gz",
+      "raw_file": "words_2.db",
+      "raw_bytes": 43048960,
+      "gz_bytes": 27136020,
+      "sha256": "d104555548a6a30b21eff2d2081f712ee92ca3d8c72e05ba0fcddd0d0e70a03b",
+      "episodes": 755
+    },
+    {
+      "id": "words_3",
+      "shard": 3,
+      "file": "words_3.db.gz",
+      "raw_file": "words_3.db",
+      "raw_bytes": 43589632,
+      "gz_bytes": 27467470,
+      "sha256": "8809fd2dab8b43fa45efd910545ce85bb0aecea1a07a0afc1bd775a49627e9e7",
+      "episodes": 772
+    },
+    {
+      "id": "words_4",
+      "shard": 4,
+      "file": "words_4.db.gz",
+      "raw_file": "words_4.db",
+      "raw_bytes": 44261376,
+      "gz_bytes": 27837798,
+      "sha256": "c95d34f90c85e4b310cac468d38e72cadd2005ec05ead324dc004ec366301816",
+      "episodes": 759
+    }
+  ],
+  "episodes": 3296,
+  "transcribed_episodes": 3018,
+  "segments": 186607,
+  "terms": 6176,
+  "words_count": 3018,
+  "total_raw_bytes": 480010240,
+  "total_gz_bytes": 225043897
+}
